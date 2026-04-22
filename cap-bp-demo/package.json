@@ -1,0 +1,29 @@
+{
+  "name": "cap-bp-demo",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@sap/cds": "^9"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "cds": {
+    "requires": {
+      "S4_BP_API": {
+        "kind": "odata-v2",
+        "model": "srv/external/API_BUSINESS_PARTNER",
+        "credentials": {
+          "url": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER",
+          "headers": {
+            "APIKey": "p4e0Ntgd3kAnYQhL6dbK8VUIoBEf6dlI",
+            "Accept": "application/json"
+          }
+        }
+      }
+    }
+  }
+}
